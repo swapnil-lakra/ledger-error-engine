@@ -1,15 +1,15 @@
-package main.java.com.ledger.faultengine.service;
+package com.ledger.faultengine.service;
 
 import java.util.List;
 import java.util.Objects;
 import java.util.function.Supplier;
 
-import main.java.com.ledger.faultengine.exception.DuplicateResourceException;
-import main.java.com.ledger.faultengine.exception.InvalidRequestException;
-import main.java.com.ledger.faultengine.exception.ResourceNotFoundException;
-import main.java.com.ledger.faultengine.exception.UnauthorizedException;
-import main.java.com.ledger.faultengine.io.RawSettlementRecord;
-import main.java.com.ledger.faultengine.io.SettlementBatchReader;
+import com.ledger.faultengine.exception.DuplicateResourceException;
+import com.ledger.faultengine.exception.InvalidRequestException;
+import com.ledger.faultengine.exception.ResourceNotFoundException;
+import com.ledger.faultengine.exception.UnauthorizedException;
+import com.ledger.faultengine.io.RawSettlementRecord;
+import com.ledger.faultengine.io.SettlementBatchReader;
 
 public class SettlementService {
     

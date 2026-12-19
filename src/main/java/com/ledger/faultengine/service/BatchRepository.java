@@ -1,8 +1,8 @@
-package main.java.com.ledger.faultengine.service;
+package com.ledger.faultengine.service;
 
 import java.util.Optional;
 
-import main.java.com.ledger.faultengine.io.RawSettlementRecord;
+import com.ledger.faultengine.io.RawSettlementRecord;
 
 public interface  BatchRepository {
     

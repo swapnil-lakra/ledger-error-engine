@@ -1,4 +1,4 @@
-package main.java.com.ledger.faultengine.io;
+package com.ledger.faultengine.io;
 
 import java.math.BigDecimal;
 import java.util.Objects;

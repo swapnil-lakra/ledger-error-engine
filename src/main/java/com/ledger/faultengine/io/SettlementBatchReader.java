@@ -1,4 +1,4 @@
-package main.java.com.ledger.faultengine.io;
+package com.ledger.faultengine.io;
 
 import java.io.BufferedReader;
 import java.io.IOException;
@@ -8,7 +8,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
 
-import main.java.com.ledger.faultengine.exception.LedgerIngestionException;
+import com.ledger.faultengine.exception.LedgerIngestionException;
 
 public class SettlementBatchReader implements AutoCloseable {
     

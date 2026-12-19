@@ -1,11 +1,11 @@
-package main.java.com.ledger.faultengine.service;
+package com.ledger.faultengine.service;
 
 import java.math.BigDecimal;
 import java.util.Objects;
 
-import main.java.com.ledger.faultengine.exception.InvalidRequestException;
-import main.java.com.ledger.faultengine.io.RawSettlementRecord;
-import main.java.com.ledger.faultengine.service.BatchRepository.BatchStatus;
+import com.ledger.faultengine.exception.InvalidRequestException;
+import com.ledger.faultengine.io.RawSettlementRecord;
+import com.ledger.faultengine.service.BatchRepository.BatchStatus;
 
 public class LedgerValidator {
     

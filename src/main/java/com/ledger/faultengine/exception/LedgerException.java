@@ -1,4 +1,4 @@
-package main.java.com.ledger.faultengine.exception;
+package com.ledger.faultengine.exception;
 
 import java.util.Objects;
 

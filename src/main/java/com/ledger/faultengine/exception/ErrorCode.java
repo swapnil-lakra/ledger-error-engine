@@ -1,4 +1,4 @@
-package main.java.com.ledger.faultengine.exception;
+package com.ledger.faultengine.exception;
 
 public enum ErrorCode {
     RESOURCES_NOT_FOUND("LEDGER_404", 404, "Requested ledger resource was not found"),
