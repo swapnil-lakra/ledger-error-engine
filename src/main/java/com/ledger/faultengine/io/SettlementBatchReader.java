@@ -38,7 +38,7 @@ public class SettlementBatchReader implements AutoCloseable {
         } catch (IOException ex){
             throw new LedgerIngestionException("Failed reading settlement batch at line " + lineNumber,
                     ex);
-        } catch (IllegalArgumentException ex){
+        } catch (IllegalArgumentException | IndexOutOfBoundsException ex){
             throw new LedgerIngestionException(
                 "Malformed settlement record at line " + lineNumber,
                 ex
@@ -56,7 +56,7 @@ public class SettlementBatchReader implements AutoCloseable {
 
         String txId = parts[0].trim();
         String accountId = parts[1].trim();
-        String rawAmount = parts[3].trim();
+        String rawAmount = parts[2].trim();
 
         if(txId.isEmpty() || accountId.isEmpty() || rawAmount.isEmpty()){
             throw new IllegalArgumentException(

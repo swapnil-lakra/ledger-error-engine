@@ -12,7 +12,7 @@ public class LedgerException extends RuntimeException {
     }
 
     public LedgerException(ErrorCode errorCode, String message, Throwable cause){
-        super(requireMessage(message));
+        super(requireMessage(message), cause);
         this.errorCode = Objects.requireNonNull(errorCode, "errorCode must not be null");
     }
 
